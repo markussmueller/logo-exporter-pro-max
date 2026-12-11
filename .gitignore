@@ -1,0 +1,10 @@
+.DS_Store
+DerivedData/
+build/
+xcuserdata/
+*.xcuserstate
+default.profraw
+# Export packages written while trying the app inside the repo
+/01 Logo & Icon/
+/01 Logo/
+/02 Icon/

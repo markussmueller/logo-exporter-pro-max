@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 642 139.37">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: HelveticaNeue, 'Helvetica Neue';
+        font-size: 94.99px;
+      }
+
+      .cls-2 {
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path class="cls-2" d="M69.69,0.00A69.69,69.69 0 1,1 69.69,139.37A69.69,69.69 0 1,1 69.69,0.00ZM69.69,34.84A34.84,34.84 0 1,0 69.69,104.53A34.84,34.84 0 1,0 69.69,34.84ZM61.32,69.69h16.72v69.69h-16.72Z"/>
+  <text class="cls-1" transform="translate(172 103.5)"><tspan x="0" y="0">Sample Co</tspan></text>
+</svg>

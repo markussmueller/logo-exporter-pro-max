@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 594.34 259.46">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-1" d="M297.17,0.00A70.00,70.00 0 1,1 297.17,140.00A70.00,70.00 0 1,1 297.17,0.00ZM297.17,35.00A35.00,35.00 0 1,0 297.17,105.00A35.00,35.00 0 1,0 297.17,35.00ZM250.94,70.00h16.80v70.00h-16.80Z"/>
+    <path class="cls-1" d="M54.17,189.46h34.00v70.00h-34.00Z"/>
+    <path class="cls-1" d="M102.17,170.00h52.00v89.46h-52.00Z"/>
+    <path class="cls-1" d="M168.17,170.00h40.00v89.46h-40.00Z"/>
+    <path class="cls-1" d="M222.17,189.46h30.00v70.00h-30.00Z"/>
+    <path class="cls-1" d="M266.17,170.00h52.00v89.46h-52.00Z"/>
+    <path class="cls-1" d="M332.17,170.00h44.00v89.46h-44.00Z"/>
+    <path class="cls-1" d="M390.17,189.46h36.00v70.00h-36.00Z"/>
+    <path class="cls-1" d="M440.17,170.00h52.00v89.46h-52.00Z"/>
+    <path class="cls-1" d="M506.17,170.00h34.00v89.46h-34.00Z"/>
+  </g>
+</svg>

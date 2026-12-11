@@ -1,0 +1,25 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install Inkscape and Ghostscript
+        env:
+          HOMEBREW_NO_AUTO_UPDATE: "1"
+        run: brew install --cask inkscape && brew install ghostscript
+      - name: Test
+        run: >
+          xcodebuild test
+          -project LogoExporterProMax.xcodeproj
+          -scheme LogoExporterProMax
+          -destination 'platform=macOS'
+          -only-testing:LogoExporterProMaxTests
+          CODE_SIGNING_ALLOWED=NO

@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		280343802DE703C1003CE693 /* SVGView in Frameworks */ = {isa = PBXBuildFile; productRef = 2803437F2DE703C1003CE693 /* SVGView */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2857B8812DE6F96800FFA74F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2857B86A2DE6F96600FFA74F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2857B8712DE6F96600FFA74F;
+			remoteInfo = "LogoExporterProMax";
+		};
+		2857B88B2DE6F96800FFA74F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2857B86A2DE6F96600FFA74F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2857B8712DE6F96600FFA74F;
+			remoteInfo = "LogoExporterProMax";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2857B8722DE6F96600FFA74F /* LogoExporterProMax.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "LogoExporterProMax.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2857B8802DE6F96800FFA74F /* LogoExporterProMaxTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "LogoExporterProMaxTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2857B88A2DE6F96800FFA74F /* LogoExporterProMaxUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "LogoExporterProMaxUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2857B8742DE6F96600FFA74F /* LogoExporterProMax */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LogoExporterProMax";
+			sourceTree = "<group>";
+		};
+		2857B8832DE6F96800FFA74F /* LogoExporterProMaxTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LogoExporterProMaxTests";
+			sourceTree = "<group>";
+		};
+		2857B88D2DE6F96800FFA74F /* LogoExporterProMaxUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "LogoExporterProMaxUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2857B86F2DE6F96600FFA74F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				280343802DE703C1003CE693 /* SVGView in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2857B87D2DE6F96800FFA74F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2857B8872DE6F96800FFA74F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2857B8692DE6F96600FFA74F = {
+			isa = PBXGroup;
+			children = (
+				2857B8742DE6F96600FFA74F /* LogoExporterProMax */,
+				2857B8832DE6F96800FFA74F /* LogoExporterProMaxTests */,
+				2857B88D2DE6F96800FFA74F /* LogoExporterProMaxUITests */,
+				2857B8732DE6F96600FFA74F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2857B8732DE6F96600FFA74F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2857B8722DE6F96600FFA74F /* LogoExporterProMax.app */,
+				2857B8802DE6F96800FFA74F /* LogoExporterProMaxTests.xctest */,
+				2857B88A2DE6F96800FFA74F /* LogoExporterProMaxUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2857B8712DE6F96600FFA74F /* LogoExporterProMax */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2857B8942DE6F96800FFA74F /* Build configuration list for PBXNativeTarget LogoExporterProMax */;
+			buildPhases = (
+				2857B86E2DE6F96600FFA74F /* Sources */,
+				2857B86F2DE6F96600FFA74F /* Frameworks */,
+				2857B8702DE6F96600FFA74F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2857B8742DE6F96600FFA74F /* LogoExporterProMax */,
+			);
+			name = "LogoExporterProMax";
+			packageProductDependencies = (
+				2803437F2DE703C1003CE693 /* SVGView */,
+			);
+			productName = "LogoExporterProMax";
+			productReference = 2857B8722DE6F96600FFA74F /* LogoExporterProMax.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2857B87F2DE6F96800FFA74F /* LogoExporterProMaxTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2857B8972DE6F96800FFA74F /* Build configuration list for PBXNativeTarget "LogoExporterProMaxTests" */;
+			buildPhases = (
+				2857B87C2DE6F96800FFA74F /* Sources */,
+				2857B87D2DE6F96800FFA74F /* Frameworks */,
+				2857B87E2DE6F96800FFA74F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2857B8822DE6F96800FFA74F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2857B8832DE6F96800FFA74F /* LogoExporterProMaxTests */,
+			);
+			name = "LogoExporterProMaxTests";
+			packageProductDependencies = (
+			);
+			productName = "LogoExporterProMaxTests";
+			productReference = 2857B8802DE6F96800FFA74F /* LogoExporterProMaxTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2857B8892DE6F96800FFA74F /* LogoExporterProMaxUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2857B89A2DE6F96800FFA74F /* Build configuration list for PBXNativeTarget "LogoExporterProMaxUITests" */;
+			buildPhases = (
+				2857B8862DE6F96800FFA74F /* Sources */,
+				2857B8872DE6F96800FFA74F /* Frameworks */,
+				2857B8882DE6F96800FFA74F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2857B88C2DE6F96800FFA74F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2857B88D2DE6F96800FFA74F /* LogoExporterProMaxUITests */,
+			);
+			name = "LogoExporterProMaxUITests";
+			packageProductDependencies = (
+			);
+			productName = "LogoExporterProMaxUITests";
+			productReference = 2857B88A2DE6F96800FFA74F /* LogoExporterProMaxUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2857B86A2DE6F96600FFA74F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					2857B8712DE6F96600FFA74F = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					2857B87F2DE6F96800FFA74F = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2857B8712DE6F96600FFA74F;
+					};
+					2857B8892DE6F96800FFA74F = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2857B8712DE6F96600FFA74F;
+					};
+				};
+			};
+			buildConfigurationList = 2857B86D2DE6F96600FFA74F /* Build configuration list for PBXProject LogoExporterProMax */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2857B8692DE6F96600FFA74F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2803437E2DE703C1003CE693 /* XCRemoteSwiftPackageReference "SVGView" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2857B8732DE6F96600FFA74F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2857B8712DE6F96600FFA74F /* LogoExporterProMax */,
+				2857B87F2DE6F96800FFA74F /* LogoExporterProMaxTests */,
+				2857B8892DE6F96800FFA74F /* LogoExporterProMaxUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2857B8702DE6F96600FFA74F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2857B87E2DE6F96800FFA74F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2857B8882DE6F96800FFA74F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2857B86E2DE6F96600FFA74F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2857B87C2DE6F96800FFA74F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2857B8862DE6F96800FFA74F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2857B8822DE6F96800FFA74F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2857B8712DE6F96600FFA74F /* LogoExporterProMax */;
+			targetProxy = 2857B8812DE6F96800FFA74F /* PBXContainerItemProxy */;
+		};
+		2857B88C2DE6F96800FFA74F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2857B8712DE6F96600FFA74F /* LogoExporterProMax */;
+			targetProxy = 2857B88B2DE6F96800FFA74F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2857B8922DE6F96800FFA74F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2857B8932DE6F96800FFA74F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		2857B8952DE6F96800FFA74F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "LogoExporterProMax/LogoExporterProMax.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 4;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_CODE_COVERAGE = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Logo Exporter Pro Max";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.markussmueller.LogoExporterProMax";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2857B8962DE6F96800FFA74F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "LogoExporterProMax/LogoExporterProMax.entitlements";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 4;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_CODE_COVERAGE = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Logo Exporter Pro Max";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LIBRARY_SEARCH_PATHS = "$(inherited)";
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.markussmueller.LogoExporterProMax";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		2857B8982DE6F96800FFA74F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.markussmueller.LogoExporterProMaxTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LogoExporterProMax.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LogoExporterProMax";
+			};
+			name = Debug;
+		};
+		2857B8992DE6F96800FFA74F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.markussmueller.LogoExporterProMaxTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LogoExporterProMax.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LogoExporterProMax";
+			};
+			name = Release;
+		};
+		2857B89B2DE6F96800FFA74F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.markussmueller.LogoExporterProMaxUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "LogoExporterProMax";
+			};
+			name = Debug;
+		};
+		2857B89C2DE6F96800FFA74F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "io.github.markussmueller.LogoExporterProMaxUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "LogoExporterProMax";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2857B86D2DE6F96600FFA74F /* Build configuration list for PBXProject LogoExporterProMax */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2857B8922DE6F96800FFA74F /* Debug */,
+				2857B8932DE6F96800FFA74F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2857B8942DE6F96800FFA74F /* Build configuration list for PBXNativeTarget LogoExporterProMax */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2857B8952DE6F96800FFA74F /* Debug */,
+				2857B8962DE6F96800FFA74F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2857B8972DE6F96800FFA74F /* Build configuration list for PBXNativeTarget "LogoExporterProMaxTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2857B8982DE6F96800FFA74F /* Debug */,
+				2857B8992DE6F96800FFA74F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2857B89A2DE6F96800FFA74F /* Build configuration list for PBXNativeTarget "LogoExporterProMaxUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2857B89B2DE6F96800FFA74F /* Debug */,
+				2857B89C2DE6F96800FFA74F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2803437E2DE703C1003CE693 /* XCRemoteSwiftPackageReference "SVGView" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/exyte/SVGView.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.6;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2803437F2DE703C1003CE693 /* SVGView */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2803437E2DE703C1003CE693 /* XCRemoteSwiftPackageReference "SVGView" */;
+			productName = SVGView;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2857B86A2DE6F96600FFA74F /* Project object */;
+}
